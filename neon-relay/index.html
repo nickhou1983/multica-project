@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a13">
+    <title>霓虹中继 · Neon Relay</title>
+  </head>
+  <body>
+    <main>
+      <div id="viewport" aria-hidden="true"></div>
+      <div id="hud" hidden>
+        <div class="objective"><span>01 / 中继巷</span><strong>清除巡逻机 <output id="targets">0 / 3</output></strong></div>
+        <div class="vitals"><span>生命值 <output id="health">100</output></span><meter id="health-bar" min="0" max="100" value="100">100</meter></div>
+        <div id="reticle" aria-hidden="true">+</div>
+        <div id="impact" aria-hidden="true"></div>
+        <div class="ammo"><span>脉冲电池</span><output id="ammo">6 / 6</output></div>
+        <div class="hint">WASD 移动 · 鼠标 瞄准 · 左键 发射 · R 充能 · Esc / P 暂停</div>
+      </div>
+      <section id="overlay" class="overlay" data-state="title" aria-labelledby="heading">
+        <div class="panel">
+          <div class="eyebrow"><span class="mark"></span> NEON RELAY / SECTOR 01</div>
+          <h1 id="heading" tabindex="-1">霓虹中继</h1>
+          <p id="message" aria-live="polite">沿中继巷前进，清除 3 台失控巡逻机。</p>
+          <progress id="progress" max="3" hidden aria-label="关卡加载进度"></progress>
+          <div id="actions" class="actions">
+            <button type="button" id="primary">开始游戏</button>
+            <button type="button" id="secondary" hidden>返回标题</button>
+          </div>
+          <div class="panel-footer">单人演示 <span>◆</span> 键盘 + 鼠标</div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
