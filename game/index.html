@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e1b">
+  <title>余光协议 · AFTERGLOW / 2500</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="stages.js"></script>
+  <script defer src="game.js"></script>
+  <script defer src="render.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div><small>AFTERGLOW / 2500</small><h1>余光协议</h1></div>
+      <button id="pause" type="button" disabled>暂停</button>
+    </header>
+    <section class="frame" aria-label="游戏区域">
+      <canvas id="screen" width="960" height="540" aria-label="余光协议横版游戏画面"></canvas>
+      <div id="hud" hidden>
+        <div><strong id="stage"></strong><small id="objective"></small></div>
+        <div id="health" aria-label="护盾"></div>
+      </div>
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <small id="kicker"></small>
+          <h2 id="title"></h2>
+          <p id="message"></p>
+          <div class="actions">
+            <button id="primary" type="button"></button>
+            <button id="secondary" type="button" hidden>返回标题</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <span><kbd>A</kbd> <kbd>D</kbd> / <kbd>←</kbd> <kbd>→</kbd> 移动</span>
+      <span><kbd>Space</kbd> / <kbd>W</kbd> 跳跃</span>
+      <span><kbd>J</kbd> / <kbd>X</kbd> 连射</span>
+      <span><kbd>Esc</kbd> 暂停</span>
+    </footer>
+  </main>
+</body>
+</html>

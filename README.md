@@ -2,6 +2,14 @@
 
 这是一份面向初次使用 Multica 的中文上手指南。你会先交给 Agent 一个不改代码的任务，再把任务归入项目，并练习如何验收结果。最后可在测试仓库里走一遍 PR 交付。前三个实验不需要连接 GitHub。
 
+## 游玩《余光协议》
+
+公元 2500 年，维修信使弧灯要穿过七个赛博朋克街区，把晨光信标送回城市中枢。游戏使用原生 HTML、CSS、JavaScript 和 Canvas，无需安装依赖；用桌面浏览器打开 [`game/index.html`](game/index.html) 即可离线游玩。
+
+- **移动：** `A` / `D` 或方向键 `←` / `→`。**跳跃：** `Space`、`W` 或 `↑`。**连射：** 按住 `J` 或 `X`。
+- 击败守门机后踏入出口；第七关击败中枢并抵达出口即通关。踩空会消耗一格护盾并回到安全地面；护盾耗尽后可以重试当前关。按 `Esc` 暂停或继续。
+- **复验：** 在已激活的 Python 虚拟环境中运行 `python -m pip install playwright`、`python -m playwright install chromium`，然后运行 `python game/test_playthrough.py`。
+
 ## 开始前
 
 - 登录 [Multica](https://multica.ai)，选择有权创建 Issue 的练习工作区。已有团队工作区时，先确认哪处适合做实验。
